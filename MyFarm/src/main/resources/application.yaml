@@ -1,0 +1,12 @@
+spring:
+  datasource:
+    url: jdbc:postgresql://localhost:5455/farmdb
+    username: prog5user
+    password: prog5pass
+    driver-class-name: org.postgresql.Driver
+
+  application:
+    name: farm
+
+server:
+  port: 8080

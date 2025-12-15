@@ -1,0 +1,7 @@
+target/
+*.class
+node_modules/
+dist/
+.idea/
+.mvn/
+db_data/
